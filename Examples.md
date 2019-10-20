@@ -41,8 +41,8 @@
 | Generator | Bison | Grammar | | |
 | Generator | Bison | Generated Parser | | |
 | Generator | WebPack | Bundled Package | | |
-| Generator | UglifyJS | Minifies Software | | |
-| Generator | Obfuscar | Minifies Software | | |
+| Generator | UglifyJS | Minified Software | | |
+| Generator | Obfuscar | Minified Software | | |
 | Analyzer | ESLint | Plugin | | |
 | Analyzer | ESLint | Analyzed Software | | |
 | Analyzer | Frama-C | | | |
