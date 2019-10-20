@@ -57,3 +57,5 @@
 | Platform | Orchestrator | Chef | Cookbook | | |
 | Platform | Orchestrator | Kubernetes | Managed Application | | |
 | Platform | Orchestrator | Kubernetes | Service Definition | | |
+
+Based on [Blue Oak Council's license test suite](https://blueoakcouncil.org/tests).
