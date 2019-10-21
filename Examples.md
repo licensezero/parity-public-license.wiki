@@ -1,79 +1,167 @@
 # Applications
 
-| Type | Project | Work | Contribute | Verb |
-|-|-|-|-|-|
-| Standalone | Inkscape | Plugin | | |
-| Standalone | Inkscape | Image | | |
-| Standalone | Signal | Message | | |
-| Plugin | Adblock Plus | | |
-| Server | NGINX | Configuration File | |
-| Server | NGINX | Web Application | |
-| Server | WordPress | Theme | |
-| Server | WordPress | Plugin | |
-| Client | Firefox | Extension | | |
-| Client | Firefox | Plugin | | |
-| Client | Firefox | Script | | |
-| Client | Firefox | Page Content | | |
-| Peer-to-Peer | Bittorrent | Shared Software | | |
-| Peer-to-Peer | Ethereum | Smart Contract | | |
+## Standalone
+
+### Inkscape
+- images
+- plugins
+
+### Signal
+
+## Plugins
+
+### Adblock Plus
+
+## Servers
+
+### NGINX
+
+### WordPress
+- themes
+  - styling
+  - markup
+  - code
+- plugins
+
+## Clients
+
+### Firefox
+- extensions
+- plugins
+- scripts
+- page content
+- web apps
+
+## Peer-to-Peer
 
 # Components
 
-| Type | Project | Work | Contribute | Verb |
-|-|-|-|-|-|
-| Library | jQuery | Application | | |
-| Library | mongo-c-driver | Application | | |
-| Library | OpenSSL | Application | | |
-| Framework | Ruby on Rails | Application | | |
-| Framework | Ember | Application | | |
-| Service | PostgreSQL | Application | | |
-| Service | NTPD | Application | | |
+## Libraries
+
+### jQuery
+
+### mongo-c-driver
+
+### OpenSSL
+
+## Frameworks
+
+### Ruby on Rails
+- applications
+  - front-end
+  - back-end
+
+### Ember
+- applications
+  - front-end
+  - back-end
+
+## Services
+
+### PostgreSQL
+- applications
+
+### NTPD
 
 # Development Tools
 
-| Type | Project | Work | Contribute | Verb |
-|-|-|-|-|-|
-| Editor | Emacs | Script | | |
-| Editor | Emacs | Edited Software | | |
-| Editor | Eclipse | Plugin | | |
-| Editor | Eclipse | Edited Software | | |
-| Editor | Eclipse | Generated Software | | |
-| Generator | Bison | Grammar | | |
-| Generator | Bison | Generated Parser | | |
-| Generator | WebPack | Bundled Package | | |
-| Generator | UglifyJS | Minified Software | | |
-| Generator | Obfuscar | Minified Software | | |
-| Analyzer | ESLint | Plugin | | |
-| Analyzer | ESLint | Analyzed Software | | |
-| Analyzer | Frama-C | | | |
-| Compiler | GCC | Front-End | | |
-| Compiler | GCC | Compiled Program | | |
-| Compiler | LLVM | Front-End | | |
-| Compiler | LLVM | Compiled Program | | |
-| Debugger | GDB | Debugged Program | | |
-| Package Manager | npm | Installed Package | | |
-| Package Manager | npm | Managed Project | | |
-| Package Manager | RPM | Installed Package | | |
-| Package Manager | RPM | Managed Project | | |
-| Revision Control System | Git | Managed Repository | | |
-| Revision Control System | Git | Extension | | |
-| Revision Control System | GitLab | Managed Repository | | |
+## Editors
+
+### Emacs
+- scripts
+- edited software
+
+### Eclipse
+- plugins
+- edited software
+- generated software
+
+## Generators
+
+### Bison
+- grammars
+- generated parsers
+
+### WebPack
+- bundled packages
+- managed applications
+
+### UglifyJS
+- minified source code
+
+## Analyzers
+
+### ESLint
+- plugins
+- linted software
+
+### Frama-C
+- linted software
+
+## Compilers
+
+### GCC
+- front-ends
+- compiled programs
+
+### LLVM
+- front-ends
+- compiled programs
+
+## Debuggers
+- debugged programs
+
+## Package Managers
+
+### npm
+- installed packages
+- managed projects
+
+### RPM
+- installed packages
+
+## Revision Control Systems
+
+### Git
+- managed repositories
+- extensions
+
+### GitLab
+- managed repositories
 
 # Platforms
 
-| Type | Project | Work | Contribute | Verb |
-|-|-|-|-|-|
-| Operating System | Linux | Invoking User-Space Program | | |
-| Operating System | Linux | Module | | |
-| Operating System | Linux | Driver | | |
-| Base System | GNU coreutils | Invoking Scripts | | |
-| Base System | Busybox | Invoking Scripts | | |
-| Interpreter | Python | Interpreted Program | | |
-| Orchestrator | Chef | Managed Application | | |
-| Orchestrator | Chef | Recipe | | |
-| Orchestrator | Chef | Cookbook | | |
-| Orchestrator | Kubernetes | Managed Application | | |
-| Orchestrator | Kubernetes | Service Definition | | |
+## Operating Systems
+
+### Linux
+- user-space programs
+- modules
+- drivers
+
+## Base Systems
+
+### GNU coreutils
+- invoking scripts
+
+## Interpreters
+
+### Python
+- interpreted scripts
+- generated code
+
+### Ethereum
+- smart contracts
+
+## Orchestrators
+
+### Chef
+- managed applications
+- recipes
+- cookbooks
+
+### Kubernetes
+- managed applications
+- service definitions
 
 ---
 
