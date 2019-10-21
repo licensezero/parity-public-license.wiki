@@ -7,6 +7,7 @@
 - plugins
 
 ### Signal
+- messages
 
 ## Plugins
 
@@ -15,6 +16,7 @@
 ## Servers
 
 ### NGINX
+- web applications
 
 ### WordPress
 - themes
@@ -32,17 +34,18 @@
 - page content
 - web apps
 
-## Peer-to-Peer
-
 # Components
 
 ## Libraries
 
 ### jQuery
+- applications
 
 ### mongo-c-driver
+- applications
 
 ### OpenSSL
+- applications
 
 ## Frameworks
 
