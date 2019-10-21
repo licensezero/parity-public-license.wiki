@@ -3,11 +3,11 @@
 ## Standalone
 
 ### Inkscape
-- images
-- plugins
+- [ ] images --- not "software"
+- [X] plugins --- developed with Inkscape, operated with Inkscape
 
 ### Signal
-- messages
+- [ ] messages --- not "software"
 
 ## Plugins
 
@@ -16,53 +16,55 @@
 ## Servers
 
 ### NGINX
-- web applications
+- [X] web applications --- developed with NGINX, operated with NGINX
 
 ### WordPress
 - themes
-  - styling
-  - markup
-  - code
-- plugins
+  - [X] styling --- developed with WordPress, operated with WordPress
+  - [X] markup --- developed with WordPress, operated with WordPress
+  - [X] code --- developed with WordPress, operated with WordPress
+- [X] plugins --- developed with WordPress, operated with WordPress
 
 ## Clients
 
 ### Firefox
-- extensions
-- plugins
-- scripts
-- page content
-- web apps
+- [X] extensions --- developed with Firefox
+- [X] plugins --- developed with Firefox, operated with Firefox
+- [X] scripts --- operated with Firefox
+- [ ] page content --- not "software"
+- [X] web apps --- operated with Firefox
 
 # Components
 
 ## Libraries
 
 ### jQuery
-- applications
+- [X] applications --- developed with jQuery, operated with jQuery
 
 ### mongo-c-driver
-- applications
+- [X] applications --- developed with mongo-g-driver
 
 ### OpenSSL
-- applications
+- [X] applications --- developed with OpenSSL
 
 ## Frameworks
 
 ### Ruby on Rails
-- applications
-  - front-end
-  - back-end
+- [X] applications
+  - [X] front-end --- developed with Ruby on Rails, operated with Ruby on Rails
+  - [X] back-end --- developed with Ruby on Rails, operated with Ruby on Rails
+  - [X] markup --- developed with Ruby on Rails
 
 ### Ember
-- applications
-  - front-end
-  - back-end
+- [X] applications
+  - [X] front-end --- developed with Ember, operated with Ember
+  - [X] back-end --- developed with Ember, operated with Ember
+  - [X] markup --- developed with Ember
 
 ## Services
 
 ### PostgreSQL
-- applications
+- [X] applications
 
 ### NTPD
 
@@ -71,100 +73,104 @@
 ## Editors
 
 ### Emacs
-- scripts
-- edited software
+- [X] scripts --- operated with Emacs
+- [X] edited software --- developed with Emacs
 
 ### Eclipse
-- plugins
-- edited software
-- generated software
+- [X] plugins --- developed with Eclipse, operated with Eclipse
+- [X] edited software --- developed with Eclipse
+- [X] generated software --- developed with Eclipse
 
 ## Generators
 
 ### Bison
-- grammars
-- generated parsers
+- [X] grammars --- developed with Bison
+- [X] generated parsers --- developed with Bison
 
 ### WebPack
-- bundled packages
-- managed applications
+- [X] bundled packages --- developed with WebPack
+- [X] managed applications --- developed with WebPack
 
 ### UglifyJS
-- minified source code
+- [X] minified source code --- developed with UglifyJS
 
 ## Analyzers
 
 ### ESLint
-- plugins
-- linted software
+- [X] plugins --- developed with ESLint, operated with ESLint, analyzed with ESLint
+- [X] linted software --- developed with ESLint, analyzed with ESLint
 
 ### Frama-C
-- linted software
+- [X] plugins --- developed with Frama-C, operated with Frama-C, analyzed with Frama-C
+- [X] linted software --- developed with Frama-C, analyzed with Frama-C
 
 ## Compilers
 
 ### GCC
-- front-ends
-- compiled programs
+- [X] front-ends --- developed with GCC, operated with GCC
+- [X] compiled programs --- developed with GCC, operated with GCC
 
 ### LLVM
-- front-ends
-- compiled programs
+- [X] front-ends --- developed with LLVM, operated with LLVM
+- [X] compiled programs --- developed with LLVM, operated with LLVM
 
 ## Debuggers
-- debugged programs
+
+### GDB
+- [X] debugged programs --- developed with GDB, analyzed with GDB
 
 ## Package Managers
 
 ### npm
-- installed packages
-- managed projects
+- [ ] installed packages
+- [X] managed projects --- developed with npm, operated with npm
 
 ### RPM
-- installed packages
+- [ ] installed packages
 
 ## Revision Control Systems
 
 ### Git
-- managed repositories
-- extensions
+- [X] managed repositories --- developed with Git
+- [X] extensions --- developed with Git, operated with Git
 
 ### GitLab
-- managed repositories
+- [X] managed repositories --- developed with GitLab
+- [X] plugins --- developed with GitLab, operated with GitLab
 
 # Platforms
 
 ## Operating Systems
 
 ### Linux
-- user-space programs
-- modules
-- drivers
+- [X] user-space programs --- developed with Linux, operated with Linux
+- [X] modules --- developed with Linux, operated with Linux
+- [X] drivers --- developed with Linux, operated with Linux
 
 ## Base Systems
 
 ### GNU coreutils
-- invoking scripts
+- [X] invoking scripts --- developed with coreutils, operated with coreutils
 
 ## Interpreters
 
 ### Python
-- interpreted scripts
-- generated code
+- [X] interpreted scripts --- developed with Python, operated with Python
+- [X] generated code --- developed with Python
 
 ### Ethereum
-- smart contracts
+- [X] smart contracts --- developed with Ethereum, operated with Ethereum
 
 ## Orchestrators
 
 ### Chef
-- managed applications
-- recipes
-- cookbooks
+- [X] managed applications --- operated with Chef
+- [X] recipes --- developed with Chef, operated with Chef
+- [X] cookbooks --- developed with Chef, operated with Chef
 
 ### Kubernetes
-- managed applications
-- service definitions
+- [X] managed applications --- operated with Kubernetes
+- [X] service definitions --- developed with Kubernetes, operated with Kubernetes
 
 ---
 
