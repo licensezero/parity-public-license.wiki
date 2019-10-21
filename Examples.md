@@ -3,11 +3,17 @@
 ## Standalone
 
 ### Inkscape
-- [ ] images --- not "software"
-- [X] plugins --- developed with Inkscape, operated with Inkscape
+
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Images | No | | | |
+| Plugins | Yes | Yes | Yes |  |
 
 ### Signal
-- [ ] messages --- not "software"
+
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Messages | No | | | |
 
 ## Plugins
 
@@ -16,55 +22,73 @@
 ## Servers
 
 ### NGINX
-- [X] web applications --- developed with NGINX, operated with NGINX
+
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Web Applications | Yes | Yes | Yes | Maybe |
 
 ### WordPress
-- themes
-  - [X] styling --- developed with WordPress, operated with WordPress
-  - [X] markup --- developed with WordPress, operated with WordPress
-  - [X] code --- developed with WordPress, operated with WordPress
-- [X] plugins --- developed with WordPress, operated with WordPress
+
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Theme Styles | Yes | Yes | Yes |  |
+| Theme Markup | Yes | Yes | Yes | |
+| Theme Code | Yes | Yes | Yes | |
+| Plugins | Yes | Yes | Yes |  |
 
 ## Clients
 
 ### Firefox
-- [X] extensions --- developed with Firefox
-- [X] plugins --- developed with Firefox, operated with Firefox
-- [X] scripts --- operated with Firefox
-- [ ] page content --- not "software"
-- [X] web apps --- operated with Firefox
+
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Extensions | Yes | Yes | | Maybe |
+| Plugins | Yes | Yes | Yes | Maybe |
+| Scripts | Yes | | Yes | Maybe |
+| Page Content | No | | |  |
+| Web Apps | Yes | | Yes | Maybe |
 
 # Components
 
 ## Libraries
 
 ### jQuery
-- [X] applications --- developed with jQuery, operated with jQuery
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Applications | Yes | Yes | Yes | |
 
 ### mongo-c-driver
-- [X] applications --- developed with mongo-g-driver
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Applications | Yes | Yes | Yes | |
 
 ### OpenSSL
-- [X] applications --- developed with OpenSSL
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Applications | Yes | Yes | Yes | |
 
 ## Frameworks
 
 ### Ruby on Rails
-- [X] applications
-  - [X] front-end --- developed with Ruby on Rails, operated with Ruby on Rails
-  - [X] back-end --- developed with Ruby on Rails, operated with Ruby on Rails
-  - [X] markup --- developed with Ruby on Rails
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Application Front-End | Yes | Yes | Yes | |
+| Application Back-End | Yes | Yes | Yes | |
+| Application Markup | Yes | Yes | Yes | |
 
 ### Ember
-- [X] applications
-  - [X] front-end --- developed with Ember, operated with Ember
-  - [X] back-end --- developed with Ember, operated with Ember
-  - [X] markup --- developed with Ember
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Application Front-End | Yes | Yes | Yes | |
+| Application Back-End | Yes | Yes | Yes | |
+| Application Markup | Yes | Yes | Yes | |
 
 ## Services
 
 ### PostgreSQL
-- [X] applications
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Applications | Yes | Yes | Yes | |
 
 ### NTPD
 
@@ -73,104 +97,144 @@
 ## Editors
 
 ### Emacs
-- [X] scripts --- operated with Emacs
-- [X] edited software --- developed with Emacs
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Scripts | Yes | Maybe | Yes | Maybe |
+| Edited Software | Yes | Yes | Maybe | Maybe |
 
 ### Eclipse
-- [X] plugins --- developed with Eclipse, operated with Eclipse
-- [X] edited software --- developed with Eclipse
-- [X] generated software --- developed with Eclipse
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Plugins | Yes | Yes | Yes | Maybe |
+| Scripts | Yes | Maybe | Yes | Maybe |
+| Edited Software | Yes | Yes | Maybe | Yes |
 
 ## Generators
 
 ### Bison
-- [X] grammars --- developed with Bison
-- [X] generated parsers --- developed with Bison
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Grammars | Yes | Yes | Yes | |
+| Parsers | Yes | Yes | | |
 
 ### WebPack
-- [X] bundled packages --- developed with WebPack
-- [X] managed applications --- developed with WebPack
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Bundled Packages | Yes | Yes | Yes | Maybe |
+| Managed Projects | Yes | Yes | Yes | Maybe |
 
 ### UglifyJS
-- [X] minified source code --- developed with UglifyJS
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Minified Source Code | Yes | Yes | | |
 
 ## Analyzers
 
 ### ESLint
-- [X] plugins --- developed with ESLint, operated with ESLint, analyzed with ESLint
-- [X] linted software --- developed with ESLint, analyzed with ESLint
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Plugins | Yes | Yes | Yes | Maybe |
+| Linted Software | Yes | Yes |  | Yes |
 
 ### Frama-C
-- [X] plugins --- developed with Frama-C, operated with Frama-C, analyzed with Frama-C
-- [X] linted software --- developed with Frama-C, analyzed with Frama-C
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Plugins | Yes | Yes | Yes | Maybe |
+| Linted Software | Yes | Yes |  | Yes |
 
 ## Compilers
 
 ### GCC
-- [X] front-ends --- developed with GCC, operated with GCC
-- [X] compiled programs --- developed with GCC, operated with GCC
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Front Ends | Yes | Yes | Yes | |
+| Compiled Programs | Yes | Yes |  | |
 
 ### LLVM
-- [X] front-ends --- developed with LLVM, operated with LLVM
-- [X] compiled programs --- developed with LLVM, operated with LLVM
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Front Ends | Yes | Yes | Yes | |
+| Compiled Programs | Yes | Yes | | |
 
 ## Debuggers
 
 ### GDB
-- [X] debugged programs --- developed with GDB, analyzed with GDB
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Debugged Programs | Maybe | Maybe | Maybe | Yes |
 
 ## Package Managers
 
 ### npm
-- [ ] installed packages
-- [X] managed projects --- developed with npm, operated with npm
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Installed Packages | Yes | Maybe | Yes | Maybe |
+| Managed Projects | Yes | Yes | Yes | Maybe |
 
 ### RPM
-- [ ] installed packages
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Installed Packages | Yes | Maybe | Yes | Maybe |
 
 ## Revision Control Systems
 
 ### Git
-- [X] managed repositories --- developed with Git
-- [X] extensions --- developed with Git, operated with Git
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Managed Repositories | Yes | Yes | Yes | Yes |
+| Extensions | Yes | Yes | Yes | |
 
 ### GitLab
-- [X] managed repositories --- developed with GitLab
-- [X] plugins --- developed with GitLab, operated with GitLab
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Managed Repositories | Yes | Yes | Yes | Yes |
+| Extensions | Yes | Yes | Yes | |
 
 # Platforms
 
 ## Operating Systems
 
 ### Linux
-- [X] user-space programs --- developed with Linux, operated with Linux
-- [X] modules --- developed with Linux, operated with Linux
-- [X] drivers --- developed with Linux, operated with Linux
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| User-Space Programs | Yes | Yes | Yes | Maybe |
+| Modules | Yes | Yes | Yes | |
+| Drivers | Yes | Yes | Yes | |
 
 ## Base Systems
 
 ### GNU coreutils
-- [X] invoking scripts --- developed with coreutils, operated with coreutils
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Invoking Scripts | Yes | Yes | Yes | |
 
 ## Interpreters
 
 ### Python
-- [X] interpreted scripts --- developed with Python, operated with Python
-- [X] generated code --- developed with Python
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Interpreted Scripts | Yes | Yes | Yes | Maybe |
+| Generated Code | Yes | Maybe | Maybe | Maybe |
 
 ### Ethereum
-- [X] smart contracts --- developed with Ethereum, operated with Ethereum
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Smart Contracts | Yes | Yes | Yes | Maybe |
 
 ## Orchestrators
 
 ### Chef
-- [X] managed applications --- operated with Chef
-- [X] recipes --- developed with Chef, operated with Chef
-- [X] cookbooks --- developed with Chef, operated with Chef
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Managed Applications | Yes | | Yes | |
+| Recipes | Yes | Yes | Yes | |
+| Cookbooks | Yes | Yes | Yes | |
 
 ### Kubernetes
-- [X] managed applications --- operated with Kubernetes
-- [X] service definitions --- developed with Kubernetes, operated with Kubernetes
+| Work | Software | Develop | Operate | Analyze |
+|-|-|-|-|-|
+| Managed Applications | Yes | | Yes | Maybe |
+| Service Definitions | Yes | Yes | Yes | |
 
 ---
 
